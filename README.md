@@ -1,5 +1,5 @@
 # Ragnarock - Song Description Board
-**Shows the RagnaCustoms description of the selected custom song directly on the song start screen of Ragnarock (Flat + VR).**
+**Shows the RagnaCustoms description of selected custom songs on the song start screen (Flat + VR).**
 
 # Features
 - Shows the mapper's description for custom songs on song start screen
@@ -33,7 +33,7 @@ All files live in your Ragnarock `Binaries/Win64` directory.
 - [SongBridge](https://github.com/Xoanon80/Ragnarock-SongBridge) (Flat or VR, matching how you play)
 - Streamer.bot (tested with v1.0.7)
 
-**VR only:**
+**VR only:** (on top)
 - [Ragnarock Streamer.bot Enhanced Overlay](https://github.com/Xoanon80/Ragnarock-Streamer.bot-Enhanced-Song-Overlay) 2.0 including "InteractionCommands" (provides the WebSocket function used to show the dialog)
 
 # Installing Mod
