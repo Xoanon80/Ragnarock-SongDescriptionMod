@@ -31,7 +31,7 @@ All files live in your Ragnarock `Binaries/Win64` directory.
 **Both versions:**
 - [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental-latest), same version as required by SongBridge (see the SongBridge README - a [backup](UE4SS/UE4SS_v3.0.1-1021-g1c1a1497.zip) of this version is kept in a sub-directory of this repository)
 - [SongBridge](https://github.com/Xoanon80/Ragnarock-SongBridge) (Flat or VR, matching how you play)
-- Streamer.bot (tested with v1.0.7)
+- [Streamer.bot](https://streamer.bot) (tested with v1.0.7)
 
 **VR only:** (on top)
 - [Ragnarock Streamer.bot Enhanced Overlay](https://github.com/Xoanon80/Ragnarock-Streamer.bot-Enhanced-Song-Overlay) 2.0 including "InteractionCommands" (provides the WebSocket function used to show the dialog)
